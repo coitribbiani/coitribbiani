@@ -35,4 +35,5 @@ Manchester City haber ve video içeriklerini çoklu RSS ve YouTube kaynaklarınd
 ## İletişim
 
 - **GitHub:** [github.com/coitribbiani](https://github.com/coitribbiani)
+- **LinkedIn:** [linkedin.com/in/mehmetkamali](https://www.linkedin.com/in/mehmetkamali/)
 - **E-posta:** mehmetkamali0101@gmail.com
